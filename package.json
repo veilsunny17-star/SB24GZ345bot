@@ -1,0 +1,19 @@
+{
+  "name": "sb24gz345bot",
+  "version": "1.0.0",
+  "description": "Telegram utility bot with TTS, translation, and quick tools",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0",
+    "dotenv": "^16.0.3",
+    "axios": "^1.4.0",
+    "google-tts-api": "^2.0.2",
+    "qrcode": "^1.5.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
